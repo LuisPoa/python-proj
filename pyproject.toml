@@ -1,0 +1,19 @@
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "B", "I", "UP", "PL"]
+ignore = ["E501"]  # Evita conflito de quebra de linha com Black
+
+# Habilita correções automáticas do Ruff quando você pedir (ou em codeActionsOnSave)
+[tool.ruff.lint.isort]
+# usa o isort embutido do Ruff para organizar imports
+
+[tool.ruff.format]
+# Mantemos Ruff como linter; quem formata é o Black.
+# Se quisesse usar "ruff format", não instale o black e tire o defaultFormatter.

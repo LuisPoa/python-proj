@@ -1,0 +1,118 @@
+# Automatically created by ruff.
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Extensões C
+*.so
+
+# ---------- Ambientes virtuais ----------
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Arquivos de ambiente/segredos
+.env
+.env.*
+!.env.example
+
+# ---------- Distribuição/empacotamento ----------
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.spec
+
+# Logs de instaladores
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ---------- Testes e cobertura ----------
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# ---------- Ferramentas estáticas / tipagem ----------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ---------- Frameworks populares ----------
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# Flask
+instance/
+.webassets-cache
+
+# Scrapy
+.scrapy
+
+# Sphinx (docs)
+docs/_build/
+doc/_build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyBuilder
+target/
+
+# mkdocs
+site/
+
+# Cython
+cython_debug/
+
+# ---------- IDEs/editores ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------- Sistema operacional (macOS) ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Icon?
+.Spotlight-V100
+.Trashes
